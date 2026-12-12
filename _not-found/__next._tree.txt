@@ -1,4 +1,4 @@
-:HL["/demo-nextjs-fumadocs/_next/static/chunks/0fl-ynhzyrd1k.css","style"]
+:HL["/demo-nextjs-fumadocs/_next/static/chunks/0qxih-53z94eh.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"bqSj5g-9RLAM9Ytdf7KXU","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"WjGzox6gJCMLyYDYpuNAl","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

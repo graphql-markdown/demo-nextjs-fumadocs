@@ -1,6 +1,6 @@
-:HL["/demo-nextjs-fumadocs/_next/static/chunks/0fl-ynhzyrd1k.css","style"]
+:HL["/demo-nextjs-fumadocs/_next/static/chunks/0qxih-53z94eh.css","style"]
 :HL["/demo-nextjs-fumadocs/_next/static/media/5f7025a340c0f0da-s.p.27fa3ydrbgk29.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"oc","k":"types/objects/folder","s":[]},"h":96,"c":"$Q3"}]]
 1:[["children",{"s":"docs","h":96,"c":"$Q2"}]]
-0:{"b":"bqSj5g-9RLAM9Ytdf7KXU","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"WjGzox6gJCMLyYDYpuNAl","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
