@@ -19,9 +19,9 @@
     "@graphql-markdown/graphql": "^1.4.0",
     "@graphql-markdown/printer-legacy": "^1.21.0",
     "@mui/material": "^9.6.0",
-    "fumadocs-core": "^16.20.1",
-    "fumadocs-mdx": "^15.6.6",
-    "fumadocs-ui": "^16.20.1",
+    "fumadocs-core": "^17.0.2",
+    "fumadocs-mdx": "^16.0.1",
+    "fumadocs-ui": "^17.0.2",
     "next": "^16.5.2",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
