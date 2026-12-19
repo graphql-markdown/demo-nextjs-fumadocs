@@ -21,18 +21,19 @@ Inside your GraphQL-Markdown + [Next.js](https://nextjs.org/)/[Fumadocs](https:/
 │   │       └── page.tsx
 │   ├── global.css            (neutral preset + reference polish)
 |   ├── layout.config.tsx
-|   └── layout.tsx
+|   ├── layout.tsx
+|   └── static-search.tsx     (static search dialog)
 ├── tests/
 │   └── visual/
 │       └── site.spec.ts      (Playwright + Argos screenshots)
 ├── playwright.config.ts
 ├── lib/
-│   ├── fumadocs-mdx.cjs
-│   └── source.ts
+│   ├── formatter.mjs
+│   ├── markdown-copy.mjs
+│   └── source.ts             (fumadocs-mdx macro collection + loader)
 ├── next.config.mjs
 ├── graphql.config.mjs
 ├── postcss.config.mjs
-├── source.config.mjs
 ├── package.json
 └── tsconfig.json
 ```
