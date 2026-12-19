@@ -4,7 +4,7 @@ import {
   DocsBody,
   DocsDescription,
   DocsTitle,
-} from 'fumadocs-ui/page';
+} from 'fumadocs-ui/layouts/notebook/page';
 import { notFound } from 'next/navigation';
 import defaultMdxComponents, { createRelativeLink } from 'fumadocs-ui/mdx';
 
@@ -15,9 +15,9 @@ export default async function Page(props: {
   const page = source.getPage(params.slug);
   if (!page) notFound();
 
-  const MDXContent = page.data.body;
+  const { body: MDXContent, toc: fullToc } = await page.data.load();
 
-  const toc = page.data.toc.filter((node) => node.depth === 3);
+  const toc = fullToc.filter((node) => node.depth === 3);
 
   return (
     <DocsPage toc={toc} full={page.data.full} footer={{enabled: false}} breadcrumb={{includePage: true}} tableOfContentPopover={{enabled: true}}>

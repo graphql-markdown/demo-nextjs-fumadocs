@@ -4,10 +4,6 @@ updates:
     directory: /
     schedule:
       interval: weekly
-    ignore:
-      # fumadocs-mdx 16 drops the generated .source/ output this demo imports
-      - dependency-name: fumadocs-mdx
-        update-types: ["version-update:semver-major"]
     groups:
       nextjs:
         patterns: ["next", "fumadocs-*"]
