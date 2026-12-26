@@ -2,4 +2,4 @@
 :HL["/demo-nextjs-fumadocs/_next/static/chunks/1q962l1oi3i98.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"ocEaEUmxjACLa45gP9ZQe","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"Wt7NgSt9afCnxDkESoYnz","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
