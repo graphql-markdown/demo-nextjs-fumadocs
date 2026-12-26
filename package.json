@@ -19,16 +19,16 @@
     "@graphql-markdown/graphql": "^1.4.0",
     "@graphql-markdown/printer-legacy": "^1.21.0",
     "@mui/material": "^9.6.0",
-    "fumadocs-core": "^17.0.2",
-    "fumadocs-mdx": "^16.0.1",
-    "fumadocs-ui": "^17.0.2",
+    "fumadocs-core": "^17.0.4",
+    "fumadocs-mdx": "^16.1.6",
+    "fumadocs-ui": "^17.0.4",
     "next": "^16.5.3",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
   },
   "devDependencies": {
-    "@argos-ci/playwright": "^8.1.0",
-    "@playwright/test": "^1.66.0",
+    "@argos-ci/playwright": "^8.3.1",
+    "@playwright/test": "^1.66.1",
     "@tailwindcss/postcss": "^4.3.5",
     "@types/mdx": "^2.0.13",
     "@types/node": "26.6.12",
@@ -37,6 +37,6 @@
     "postcss": "^8.5.35",
     "serve": "^14.2.8",
     "tailwindcss": "^4.2.2",
-    "typescript": "^7.0.2"
+    "typescript": "^7.1.2"
   }
 }
